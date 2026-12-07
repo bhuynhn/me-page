@@ -1,0 +1,6 @@
+# local tooling
+.claude/
+nul
+
+# source footage (the page uses the compressed copies)
+video/me with a shark.mp4
