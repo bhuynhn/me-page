@@ -82,14 +82,6 @@
       radial-gradient(ellipse 25% 18% at 8% 6%, rgba(140,95,40,.14), transparent 70%),
       radial-gradient(ellipse 120% 90% at 50% 45%, transparent 55%, rgba(120,80,30,.35) 100%);
   }
-  /* folds: once down the middle, twice across */
-  .sheet::after {
-    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-    background:
-      linear-gradient(90deg, transparent calc(50% - 22px), rgba(80,55,20,.14) calc(50% - 1px), rgba(255,250,235,.35) calc(50% + 1px), transparent calc(50% + 22px)),
-      linear-gradient(180deg, transparent calc(33% - 16px), rgba(80,55,20,.10) calc(33% - 1px), rgba(255,250,235,.28) calc(33% + 1px), transparent calc(33% + 16px)),
-      linear-gradient(180deg, transparent calc(66% - 16px), rgba(80,55,20,.10) calc(66% - 1px), rgba(255,250,235,.28) calc(66% + 1px), transparent calc(66% + 16px));
-  }
   @keyframes unfold {
     from { opacity: 0; transform: rotate(-4deg) scale(.92) translateY(30px); }
     to   { opacity: 1; transform: rotate(var(--tilt)) scale(1) translateY(0); }
