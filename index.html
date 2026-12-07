@@ -161,6 +161,7 @@
   .vignette .caption { border-top: 1px solid var(--rule); margin-top: 8px; padding-top: 5px; font-size: 13px; line-height: 1.3; }
   .vignette .fig { font-family: 'IM Fell English SC', serif; font-style: normal; color: var(--ink); margin-right: 3px; }
   .vignette .reg { transform: translate(.8px, .5px); }
+  .story > .vignette { margin-bottom: 14px; }
   .bite-needle { transform-box: view-box; transform-origin: 100px 112px; animation: bite 7s ease-in-out infinite; }
   @keyframes bite {
     0%, 100% { transform: rotate(-38deg); }
@@ -827,37 +828,6 @@
     <h2 class="section-head ink">Spellwork &amp; Enchantments</h2>
     <div class="spell-grid">
       <article class="story ink">
-        <figure class="photo">
-          <div class="frame">
-            <video autoplay muted loop playsinline preload="auto" aria-label="Moving picture of Bao Huynh holding a small shark on a jetty">
-              <source src="video/shark.mp4" type="video/mp4">
-            </video>
-          </div>
-          <figcaption class="caption">Field research: one small shark, one very pleased angler.</figcaption>
-        </figure>
-        <h3>Reel Talk: Gulf Coast Anglers Told Where the Fish Are Biting</h3>
-        <div class="meta"><span class="stamp">Exclusive</span>Personal Project · Node · Express · PostgreSQL</div>
-        <p>A real-time fishing-conditions app covering 74 spots along the Texas Gulf Coast. Its <em>Fish Bite Index</em> weighs weather, tides, water temperature, barometric pressure and the phase of the moon into a single score from 0 to 100, a calculation some readers suspect involves Divination.</p>
-        <p>An interactive map, tide charts, and gear, rig and bait advice for each location round out the enchantment. Data is drawn from NOAA and OpenWeather; the front end runs on Cloudflare Pages and the API on Railway.</p>
-        <p><a href="https://reeltalkfishing.com" target="_blank" rel="noopener">Cast a line at reeltalkfishing.com →</a></p>
-      </article>
-
-      <div class="spell-col">
-      <article class="story ink">
-        <h3>From the Ledger Desk: Tax Work, Automated</h3>
-        <div class="meta">Grant Thornton · Alteryx · Python · SQL · Power BI</div>
-        <p>As a Senior Associate in Tax Technology, Huynh gathered requirements from internal teams and clients, then extracted, cleaned and combined data from many sources to automate tax calculations and complex business reporting.</p>
-        <p>The results were delivered as executive dashboards, and the work extended to liaising with offshore teams and answering IRS and state notices on clients’ behalf.</p>
-      </article>
-
-      <article class="story ink">
-        <h3>Opinion: Every Accountant Should Learn to Code</h3>
-        <div class="meta">Editorial · By B. Huynh, CPA</div>
-        <p>“The hours we spend copying figures between spreadsheets are hours we could spend understanding them,” writes our columnist. “A little Python goes further than any Accio.” Letters in reply may be sent to <a href="#owl">the usual address</a>.</p>
-      </article>
-      </div>
-
-      <div class="spell-side">
         <!-- engraving: the Fish Bite Index as a brass barometer -->
         <figure class="vignette ink">
           <svg viewBox="0 0 200 132" role="img" aria-label="Engraving of a gauge labelled Slow to Biting, its needle wavering">
@@ -881,6 +851,70 @@
           </svg>
           <figcaption class="caption"><span class="fig">Fig. I.</span> The Fish Bite Index, consulted before every cast.</figcaption>
         </figure>
+        <h3>Reel Talk: Gulf Coast Anglers Told Where the Fish Are Biting</h3>
+        <div class="meta"><span class="stamp">Exclusive</span>Personal Project · Node · Express · PostgreSQL</div>
+        <p>A real-time fishing-conditions app covering 74 spots along the Texas Gulf Coast. Its <em>Fish Bite Index</em> weighs weather, tides, water temperature, barometric pressure and the phase of the moon into a single score from 0 to 100, a calculation some readers suspect involves Divination.</p>
+        <p>An interactive map, tide charts, and gear, rig and bait advice for each location round out the enchantment. Data is drawn from NOAA and OpenWeather; the front end runs on Cloudflare Pages and the API on Railway.</p>
+        <p><a href="https://reeltalkfishing.com" target="_blank" rel="noopener">Cast a line at reeltalkfishing.com →</a></p>
+      </article>
+
+      <div class="spell-col">
+      <article class="story ink">
+        <h3>From the Ledger Desk: Tax Work, Automated</h3>
+        <div class="meta">Grant Thornton · Alteryx · Python · SQL · Power BI</div>
+        <p>As a Senior Associate in Tax Technology, Huynh gathered requirements from internal teams and clients, then extracted, cleaned and combined data from many sources to automate tax calculations and complex business reporting.</p>
+        <p>The results were delivered as executive dashboards, and the work extended to liaising with offshore teams and answering IRS and state notices on clients’ behalf.</p>
+      </article>
+
+      <!-- engraving: an open ledger with a quill laid across it -->
+      <figure class="vignette ink">
+        <svg class="ledger" viewBox="-8 -36 224 162" role="img" aria-label="Engraving of an open ledger: a quill writes a column of entries, underlines the total and the page turns">
+          <g stroke="#1a150e" stroke-linejoin="round">
+            <path d="M6 46 Q56 30 100 46 Q144 30 194 46 V120 Q144 106 100 124 Q56 106 6 120 Z" fill="url(#hatch)" stroke-width="1.4"/>
+            <path d="M14 42 Q58 28 100 42 V116 Q58 102 14 114 Z" fill="#fbf4e0" stroke-width="1"/>
+            <path d="M66 36 Q90 37 100 42 V116 Q90 112 66 109 Z" fill="url(#dots)" mask="url(#toneRight)" stroke="none"/>
+            <g stroke-width=".5" opacity=".35"><line x1="22" y1="57" x2="92" y2="57"/><line x1="22" y1="66" x2="92" y2="66"/><line x1="22" y1="75" x2="92" y2="75"/><line x1="22" y1="84" x2="92" y2="84"/><line x1="22" y1="93" x2="92" y2="93"/><line x1="22" y1="102" x2="92" y2="102"/></g>
+            <g stroke-width="1" stroke-linecap="round" opacity=".28"><line x1="26" y1="52" x2="70" y2="52"/><line x1="26" y1="61" x2="56" y2="61"/><line x1="26" y1="70" x2="74" y2="70"/><line x1="26" y1="79" x2="50" y2="79"/><line x1="26" y1="88" x2="64" y2="88"/></g>
+            <path d="M100 42 Q142 28 186 42 V114 Q142 102 100 116 Z" fill="#fbf4e0" stroke-width="1"/>
+            <path d="M100 42 Q112 37 134 36 V109 Q112 112 100 116 Z" fill="url(#dots)" mask="url(#toneLeft)" stroke="none"/>
+            <g stroke-width=".5" opacity=".35"><line x1="108" y1="57" x2="178" y2="57"/><line x1="108" y1="66" x2="178" y2="66"/><line x1="108" y1="75" x2="178" y2="75"/><line x1="108" y1="84" x2="178" y2="84"/><line x1="108" y1="93" x2="178" y2="93"/><line x1="108" y1="102" x2="178" y2="102"/><line x1="156" y1="48" x2="156" y2="106"/></g>
+            <!-- the leaf being written on; it turns over at the end of each loop -->
+            <g class="leaf">
+              <path d="M100 42 Q142 28 186 42 V114 Q142 102 100 116 Z" fill="#fbf4e0" stroke-width="1"/>
+              <path d="M100 42 Q112 37 134 36 V109 Q112 112 100 116 Z" fill="url(#dots)" mask="url(#toneLeft)" stroke="none"/>
+              <g stroke-width=".5" opacity=".35"><line x1="108" y1="57" x2="178" y2="57"/><line x1="108" y1="66" x2="178" y2="66"/><line x1="108" y1="75" x2="178" y2="75"/><line x1="108" y1="84" x2="178" y2="84"/><line x1="108" y1="93" x2="178" y2="93"/><line x1="108" y1="102" x2="178" y2="102"/><line x1="156" y1="48" x2="156" y2="106"/></g>
+              <g><path class="w w0" pathLength="1" d="M110 54 q1.30 -1.32 2.60 0 q1.30 1.16 2.60 0 q1.30 -1.63 2.60 0 q1.30 1.09 2.60 0 q1.30 -1.52 2.60 0 q1.30 1.36 2.60 0 q1.30 -1.07 2.60 0 q1.30 1.49 2.60 0 q1.30 -1.06 2.60 0 q1.30 1.43 2.60 0 q1.30 -1.09 2.60 0 q1.30 1.10 2.60 0"/><path class="w w1" pathLength="1" d="M163 54 q0.85 -1.75 1.70 0 q0.85 2.22 1.70 0 q0.85 -1.40 1.70 0 q0.85 1.52 1.70 0 q0.85 -1.98 1.70 0 q0.85 2.35 1.70 0 q0.85 -1.93 1.70 0 q0.85 1.72 1.70 0"/><path class="w w2" pathLength="1" d="M110 63 q1.30 -1.93 2.60 0 q1.30 1.06 2.60 0 q1.30 -1.82 2.60 0 q1.30 1.29 2.60 0 q1.30 -1.15 2.60 0 q1.30 1.13 2.60 0 q1.30 -1.31 2.60 0 q1.30 1.78 2.60 0 q1.30 -1.19 2.60 0"/><path class="w w3" pathLength="1" d="M161 63 q0.85 -1.93 1.70 0 q0.85 2.00 1.70 0 q0.85 -1.69 1.70 0 q0.85 1.89 1.70 0 q0.85 -1.33 1.70 0 q0.85 1.33 1.70 0 q0.85 -1.50 1.70 0 q0.85 2.05 1.70 0 q0.85 -1.75 1.70 0"/><path class="w w4" pathLength="1" d="M110 72 q1.30 -1.31 2.60 0 q1.30 1.57 2.60 0 q1.30 -1.44 2.60 0 q1.30 1.30 2.60 0 q1.30 -1.76 2.60 0 q1.30 1.67 2.60 0 q1.30 -1.25 2.60 0 q1.30 1.56 2.60 0 q1.30 -1.51 2.60 0 q1.30 1.84 2.60 0 q1.30 -1.70 2.60 0 q1.30 1.29 2.60 0 q1.30 -1.94 2.60 0 q1.30 1.13 2.60 0"/><path class="w w5" pathLength="1" d="M164 72 q0.85 -1.74 1.70 0 q0.85 2.13 1.70 0 q0.85 -1.44 1.70 0 q0.85 1.82 1.70 0 q0.85 -1.31 1.70 0 q0.85 2.03 1.70 0 q0.85 -2.14 1.70 0"/><path class="w w6" pathLength="1" d="M110 81 q1.30 -1.56 2.60 0 q1.30 1.84 2.60 0 q1.30 -1.31 2.60 0 q1.30 1.67 2.60 0 q1.30 -1.58 2.60 0 q1.30 1.56 2.60 0 q1.30 -1.45 2.60 0"/><path class="w w7" pathLength="1" d="M162 81 q0.85 -2.23 1.70 0 q0.85 2.35 1.70 0 q0.85 -1.81 1.70 0 q0.85 2.03 1.70 0 q0.85 -1.33 1.70 0 q0.85 2.07 1.70 0 q0.85 -2.01 1.70 0 q0.85 2.41 1.70 0"/><path class="w w8" pathLength="1" d="M110 90 q1.30 -1.79 2.60 0 q1.30 1.29 2.60 0 q1.30 -1.38 2.60 0 q1.30 1.65 2.60 0 q1.30 -1.04 2.60 0 q1.30 1.45 2.60 0 q1.30 -1.18 2.60 0 q1.30 1.13 2.60 0 q1.30 -1.08 2.60 0 q1.30 1.74 2.60 0 q1.30 -1.14 2.60 0"/><path class="w w9" pathLength="1" d="M160 90 q0.85 -1.55 1.70 0 q0.85 1.71 1.70 0 q0.85 -2.27 1.70 0 q0.85 1.35 1.70 0 q0.85 -1.78 1.70 0 q0.85 1.89 1.70 0 q0.85 -2.28 1.70 0 q0.85 2.21 1.70 0 q0.85 -2.26 1.70 0"/><path class="w w10 red reg" pathLength="1" d="M158 96 H177"/><path class="w w11 red reg" pathLength="1" d="M158 98.6 H177"/></g>
+              <g class="leaf-back">
+                <path d="M100 42 Q142 28 186 42 V114 Q142 102 100 116 Z" fill="#f6ecd2" stroke-width="1"/>
+                <g stroke-width=".5" opacity=".35"><line x1="108" y1="57" x2="178" y2="57"/><line x1="108" y1="66" x2="178" y2="66"/><line x1="108" y1="75" x2="178" y2="75"/><line x1="108" y1="84" x2="178" y2="84"/><line x1="108" y1="93" x2="178" y2="93"/><line x1="108" y1="102" x2="178" y2="102"/></g>
+                <g stroke-width="1" stroke-linecap="round" opacity=".28"><line x1="130" y1="52" x2="174" y2="52"/><line x1="144" y1="61" x2="174" y2="61"/><line x1="126" y1="70" x2="174" y2="70"/><line x1="150" y1="79" x2="174" y2="79"/><line x1="136" y1="88" x2="174" y2="88"/></g>
+              </g>
+            </g>
+            <!-- shadow cast while the leaf is in the air -->
+            <path class="lift" d="M100 42 Q120 60 140 116 L100 116 Z" fill="url(#dots)" stroke="none"/>
+            <g class="pen">
+              <g transform="scale(.7)">
+                <path d="M6 -8 C14 -30 34 -54 60 -70 C54 -50 36 -26 6 -8 Z" fill="url(#hatch)" stroke-width="1.1"/>
+                <path d="M6 -8 C20 -26 40 -50 60 -70" fill="none" stroke-width=".7"/>
+                <path d="M0 0 L6 -8" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M0 0 L3.2 -7.4 L7.6 -5.4 Z" fill="#1a150e"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+        <figcaption class="caption"><span class="fig">Fig. II.</span> The books, balanced to the last Knut.</figcaption>
+      </figure>
+      </div>
+
+      <div class="spell-side">
+        <figure class="photo">
+          <div class="frame">
+            <video autoplay muted loop playsinline preload="auto" aria-label="Moving picture of Bao Huynh holding a small shark on a jetty">
+              <source src="video/shark.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption class="caption">Field research: one small shark, one very pleased angler.</figcaption>
+        </figure>
 
         <aside class="pullquote ink">
           <svg viewBox="0 0 40 20" aria-hidden="true"><use href="#fleuron"/></svg>
@@ -888,44 +922,11 @@
           <cite>B. Huynh, CPA</cite>
         </aside>
 
-        <!-- engraving: an open ledger with a quill laid across it -->
-        <figure class="vignette ink">
-          <svg class="ledger" viewBox="-8 -36 224 162" role="img" aria-label="Engraving of an open ledger: a quill writes a column of entries, underlines the total and the page turns">
-            <g stroke="#1a150e" stroke-linejoin="round">
-              <path d="M6 46 Q56 30 100 46 Q144 30 194 46 V120 Q144 106 100 124 Q56 106 6 120 Z" fill="url(#hatch)" stroke-width="1.4"/>
-              <path d="M14 42 Q58 28 100 42 V116 Q58 102 14 114 Z" fill="#fbf4e0" stroke-width="1"/>
-              <path d="M66 36 Q90 37 100 42 V116 Q90 112 66 109 Z" fill="url(#dots)" mask="url(#toneRight)" stroke="none"/>
-              <g stroke-width=".5" opacity=".35"><line x1="22" y1="57" x2="92" y2="57"/><line x1="22" y1="66" x2="92" y2="66"/><line x1="22" y1="75" x2="92" y2="75"/><line x1="22" y1="84" x2="92" y2="84"/><line x1="22" y1="93" x2="92" y2="93"/><line x1="22" y1="102" x2="92" y2="102"/></g>
-              <g stroke-width="1" stroke-linecap="round" opacity=".28"><line x1="26" y1="52" x2="70" y2="52"/><line x1="26" y1="61" x2="56" y2="61"/><line x1="26" y1="70" x2="74" y2="70"/><line x1="26" y1="79" x2="50" y2="79"/><line x1="26" y1="88" x2="64" y2="88"/></g>
-              <path d="M100 42 Q142 28 186 42 V114 Q142 102 100 116 Z" fill="#fbf4e0" stroke-width="1"/>
-              <path d="M100 42 Q112 37 134 36 V109 Q112 112 100 116 Z" fill="url(#dots)" mask="url(#toneLeft)" stroke="none"/>
-              <g stroke-width=".5" opacity=".35"><line x1="108" y1="57" x2="178" y2="57"/><line x1="108" y1="66" x2="178" y2="66"/><line x1="108" y1="75" x2="178" y2="75"/><line x1="108" y1="84" x2="178" y2="84"/><line x1="108" y1="93" x2="178" y2="93"/><line x1="108" y1="102" x2="178" y2="102"/><line x1="156" y1="48" x2="156" y2="106"/></g>
-              <!-- the leaf being written on; it turns over at the end of each loop -->
-              <g class="leaf">
-                <path d="M100 42 Q142 28 186 42 V114 Q142 102 100 116 Z" fill="#fbf4e0" stroke-width="1"/>
-                <path d="M100 42 Q112 37 134 36 V109 Q112 112 100 116 Z" fill="url(#dots)" mask="url(#toneLeft)" stroke="none"/>
-                <g stroke-width=".5" opacity=".35"><line x1="108" y1="57" x2="178" y2="57"/><line x1="108" y1="66" x2="178" y2="66"/><line x1="108" y1="75" x2="178" y2="75"/><line x1="108" y1="84" x2="178" y2="84"/><line x1="108" y1="93" x2="178" y2="93"/><line x1="108" y1="102" x2="178" y2="102"/><line x1="156" y1="48" x2="156" y2="106"/></g>
-                <g><path class="w w0" pathLength="1" d="M110 54 q1.30 -1.32 2.60 0 q1.30 1.16 2.60 0 q1.30 -1.63 2.60 0 q1.30 1.09 2.60 0 q1.30 -1.52 2.60 0 q1.30 1.36 2.60 0 q1.30 -1.07 2.60 0 q1.30 1.49 2.60 0 q1.30 -1.06 2.60 0 q1.30 1.43 2.60 0 q1.30 -1.09 2.60 0 q1.30 1.10 2.60 0"/><path class="w w1" pathLength="1" d="M163 54 q0.85 -1.75 1.70 0 q0.85 2.22 1.70 0 q0.85 -1.40 1.70 0 q0.85 1.52 1.70 0 q0.85 -1.98 1.70 0 q0.85 2.35 1.70 0 q0.85 -1.93 1.70 0 q0.85 1.72 1.70 0"/><path class="w w2" pathLength="1" d="M110 63 q1.30 -1.93 2.60 0 q1.30 1.06 2.60 0 q1.30 -1.82 2.60 0 q1.30 1.29 2.60 0 q1.30 -1.15 2.60 0 q1.30 1.13 2.60 0 q1.30 -1.31 2.60 0 q1.30 1.78 2.60 0 q1.30 -1.19 2.60 0"/><path class="w w3" pathLength="1" d="M161 63 q0.85 -1.93 1.70 0 q0.85 2.00 1.70 0 q0.85 -1.69 1.70 0 q0.85 1.89 1.70 0 q0.85 -1.33 1.70 0 q0.85 1.33 1.70 0 q0.85 -1.50 1.70 0 q0.85 2.05 1.70 0 q0.85 -1.75 1.70 0"/><path class="w w4" pathLength="1" d="M110 72 q1.30 -1.31 2.60 0 q1.30 1.57 2.60 0 q1.30 -1.44 2.60 0 q1.30 1.30 2.60 0 q1.30 -1.76 2.60 0 q1.30 1.67 2.60 0 q1.30 -1.25 2.60 0 q1.30 1.56 2.60 0 q1.30 -1.51 2.60 0 q1.30 1.84 2.60 0 q1.30 -1.70 2.60 0 q1.30 1.29 2.60 0 q1.30 -1.94 2.60 0 q1.30 1.13 2.60 0"/><path class="w w5" pathLength="1" d="M164 72 q0.85 -1.74 1.70 0 q0.85 2.13 1.70 0 q0.85 -1.44 1.70 0 q0.85 1.82 1.70 0 q0.85 -1.31 1.70 0 q0.85 2.03 1.70 0 q0.85 -2.14 1.70 0"/><path class="w w6" pathLength="1" d="M110 81 q1.30 -1.56 2.60 0 q1.30 1.84 2.60 0 q1.30 -1.31 2.60 0 q1.30 1.67 2.60 0 q1.30 -1.58 2.60 0 q1.30 1.56 2.60 0 q1.30 -1.45 2.60 0"/><path class="w w7" pathLength="1" d="M162 81 q0.85 -2.23 1.70 0 q0.85 2.35 1.70 0 q0.85 -1.81 1.70 0 q0.85 2.03 1.70 0 q0.85 -1.33 1.70 0 q0.85 2.07 1.70 0 q0.85 -2.01 1.70 0 q0.85 2.41 1.70 0"/><path class="w w8" pathLength="1" d="M110 90 q1.30 -1.79 2.60 0 q1.30 1.29 2.60 0 q1.30 -1.38 2.60 0 q1.30 1.65 2.60 0 q1.30 -1.04 2.60 0 q1.30 1.45 2.60 0 q1.30 -1.18 2.60 0 q1.30 1.13 2.60 0 q1.30 -1.08 2.60 0 q1.30 1.74 2.60 0 q1.30 -1.14 2.60 0"/><path class="w w9" pathLength="1" d="M160 90 q0.85 -1.55 1.70 0 q0.85 1.71 1.70 0 q0.85 -2.27 1.70 0 q0.85 1.35 1.70 0 q0.85 -1.78 1.70 0 q0.85 1.89 1.70 0 q0.85 -2.28 1.70 0 q0.85 2.21 1.70 0 q0.85 -2.26 1.70 0"/><path class="w w10 red reg" pathLength="1" d="M158 96 H177"/><path class="w w11 red reg" pathLength="1" d="M158 98.6 H177"/></g>
-                <g class="leaf-back">
-                  <path d="M100 42 Q142 28 186 42 V114 Q142 102 100 116 Z" fill="#f6ecd2" stroke-width="1"/>
-                  <g stroke-width=".5" opacity=".35"><line x1="108" y1="57" x2="178" y2="57"/><line x1="108" y1="66" x2="178" y2="66"/><line x1="108" y1="75" x2="178" y2="75"/><line x1="108" y1="84" x2="178" y2="84"/><line x1="108" y1="93" x2="178" y2="93"/><line x1="108" y1="102" x2="178" y2="102"/></g>
-                  <g stroke-width="1" stroke-linecap="round" opacity=".28"><line x1="130" y1="52" x2="174" y2="52"/><line x1="144" y1="61" x2="174" y2="61"/><line x1="126" y1="70" x2="174" y2="70"/><line x1="150" y1="79" x2="174" y2="79"/><line x1="136" y1="88" x2="174" y2="88"/></g>
-                </g>
-              </g>
-              <!-- shadow cast while the leaf is in the air -->
-              <path class="lift" d="M100 42 Q120 60 140 116 L100 116 Z" fill="url(#dots)" stroke="none"/>
-              <g class="pen">
-                <g transform="scale(.7)">
-                  <path d="M6 -8 C14 -30 34 -54 60 -70 C54 -50 36 -26 6 -8 Z" fill="url(#hatch)" stroke-width="1.1"/>
-                  <path d="M6 -8 C20 -26 40 -50 60 -70" fill="none" stroke-width=".7"/>
-                  <path d="M0 0 L6 -8" stroke-width="1.6" stroke-linecap="round"/>
-                  <path d="M0 0 L3.2 -7.4 L7.6 -5.4 Z" fill="#1a150e"/>
-                </g>
-              </g>
-            </g>
-          </svg>
-          <figcaption class="caption"><span class="fig">Fig. II.</span> The books, balanced to the last Knut.</figcaption>
-        </figure>
+        <article class="story ink">
+          <h3>Opinion: Every Accountant Should Learn to Code</h3>
+          <div class="meta">Editorial · By B. Huynh, CPA</div>
+          <p>“The hours we spend copying figures between spreadsheets are hours we could spend understanding them,” writes our columnist. “A little Python goes further than any Accio.” Letters in reply may be sent to <a href="#owl">the usual address</a>.</p>
+        </article>
       </div>
     </div>
   </section>
